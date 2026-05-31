@@ -1,4 +1,4 @@
-# 视频流开发**——**视觉大模型
+# 视频流开发——视觉大模型
 
 ```
 # 视频智能分析系统（
@@ -61,7 +61,8 @@ pip install opencv-python pillow langchain langchain-openai ultralytics
    python 2.py
    ```
 
-![a45e06000d8d4de0b9f0dc47fc3a2171](C:\Users\81955\AppData\Local\Temp\a45e06000d8d4de0b9f0dc47fc3a2171.png)
+<img width="1704" height="608" alt="0fa2d382cdaa4646b983646405795022" src="https://github.com/user-attachments/assets/8188e403-13df-4417-bb60-b313fd6d7afd" />
+
 
 ### 3. 运行 stream.py（纯 YOLO 姿态检测）
 
